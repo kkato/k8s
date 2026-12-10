@@ -77,6 +77,9 @@ spec:
         # Text-to-speech engine, reached by pgcast over localhost only.
         - name: voicevox
           image: voicevox/voicevox_engine:cpu-amd64-ubuntu24.04-0.26.2
+          # The image's entrypoint switches user with gosu, which a non-root pod cannot do.
+          command: [/opt/voicevox_engine/run]
+          args: [--host, 0.0.0.0]
           env:
             - name: HOME
               value: /voicevox-home
