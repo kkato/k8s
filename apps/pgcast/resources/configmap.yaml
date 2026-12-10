@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pgcast-config
+  namespace: pgcast
+data:
+  config.json: |
+    {
+      "data_dir": "/app/data",
+      "listen": "0.0.0.0:8080",
+      "base_url": "https://pgcast.kkato.app",
+      "title": "pgcast｜PostgreSQL 機能解説",
+      "description": "PostgreSQL の機能を毎朝ひとつ、四国めたんとずんだもんが解説します。VOICEVOX:四国めたん / VOICEVOX:ずんだもん",
+      "image_url": "",
+      "poll_interval": "30m",
+      "source": { "repo": "kkato/pgcast", "ref": "claude/episodes", "dir": "episodes" },
+      "voicevox": {
+        "url": "http://127.0.0.1:50021",
+        "speed": 1.15,
+        "pause": "350ms",
+        "speakers": { "metan": 2, "zundamon": 3 }
+      }
+    }
