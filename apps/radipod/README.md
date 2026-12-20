@@ -4,7 +4,7 @@
 
 | 番組 | 放送局 | RSS |
 | --- | --- | --- |
-| 安住紳一郎の日曜天国 | TBS | `https://radipod.kkato.app/feeds/nichiyo.xml` |
+| 安住紳一郎の日曜天国 | TBS | `https://radipod.kkato.app/feeds/nichiten.xml` |
 | オードリーのオールナイトニッポン | LFR | `https://radipod.kkato.app/feeds/audrey.xml` |
 | 東京03の好きにさせるかッ！ | JOAK | `https://radipod.kkato.app/feeds/tokyo03.xml` |
 
