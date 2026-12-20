@@ -1,6 +1,10 @@
 # radipod
 
-「安住紳一郎の日曜天国」を録音し、外出先のAntennaPodからストリーミング再生する。
+次の番組を録音し、外出先のAntennaPodからストリーミング再生する。
+
+- 安住紳一郎の日曜天国（TBS）
+- オードリーのオールナイトニッポン（LFR）
+- 東京03の好きにさせるかッ！（JOAK。番組表では「東京０３」と全角のため、後半の「好きにさせるかッ」で照合する）
 
 - RSS: `https://radipod.kkato.app/feed.xml`
 - 表示名は「radipod｜日曜天国」。専用カバーは `configmap.yaml` の `image_url` で指定する。
