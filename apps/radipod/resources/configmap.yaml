@@ -9,14 +9,32 @@ data:
       "data_dir": "/app/data",
       "listen": "0.0.0.0:8080",
       "base_url": "https://radipod.kkato.app",
-      "title": "radipod｜日曜天国",
-      "image_url": "https://megaphone.imgix.net/podcasts/b15dd10e-dcc7-11ed-aff8-53dfe2b74109/image/07a248e9063822af458a022fc0f4d9a6.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "title": "radipod",
+      "image_url": "https://raw.githubusercontent.com/kkato/radipod/1e35840231ee044a5b5c870f326811347879f863/assets/radipod-cover-v1.png",
       "poll_interval": "30m",
       "lookback_days": 7,
       "record_timeout": "30m",
       "rules": [
-        { "station": "TBS", "match": "日曜天国" },
-        { "station": "LFR", "match": "オードリーのオールナイトニッポン" },
-        { "station": "JOAK", "match": "好きにさせるかッ" }
+        {
+          "station": "TBS",
+          "match": "日曜天国",
+          "feed": "nichiten",
+          "title": "安住紳一郎の日曜天国",
+          "image_url": "https://megaphone.imgix.net/podcasts/b15dd10e-dcc7-11ed-aff8-53dfe2b74109/image/07a248e9063822af458a022fc0f4d9a6.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
+          "station": "LFR",
+          "match": "オードリーのオールナイトニッポン",
+          "feed": "audrey",
+          "title": "オードリーのオールナイトニッポン",
+          "image_url": "https://www.allnightnippon.com/wp/assets/uploads/2024/03/8f8f2ad1c0b627b1c5b12ec6e6be5536.jpg"
+        },
+        {
+          "station": "JOAK",
+          "match": "好きにさせるかッ",
+          "feed": "tokyo03",
+          "title": "東京03の好きにさせるかッ！",
+          "image_url": "https://img.nhk.jp/static/assets/images/radioseries/rs/Y5MG659NGN/Y5MG659NGN-org_4f3e4be580eca1270486152aadd0acc2.jpg"
+        }
       ]
     }

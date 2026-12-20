@@ -1,13 +1,16 @@
 # radipod
 
-次の番組を録音し、外出先のAntennaPodからストリーミング再生する。
+次の番組を録音し、外出先のAntennaPodからストリーミング再生する。番組ごとに別のフィードを配信し、それぞれ番組名と公式画像で表示する。
 
-- 安住紳一郎の日曜天国（TBS）
-- オードリーのオールナイトニッポン（LFR）
-- 東京03の好きにさせるかッ！（JOAK。番組表では「東京０３」と全角のため、後半の「好きにさせるかッ」で照合する）
+| 番組 | 放送局 | RSS |
+| --- | --- | --- |
+| 安住紳一郎の日曜天国 | TBS | `https://radipod.kkato.app/feeds/nichiten.xml` |
+| オードリーのオールナイトニッポン | LFR | `https://radipod.kkato.app/feeds/audrey.xml` |
+| 東京03の好きにさせるかッ！ | JOAK | `https://radipod.kkato.app/feeds/tokyo03.xml` |
 
-- RSS: `https://radipod.kkato.app/feed.xml`
-- 表示名は「radipod｜日曜天国」。専用カバーは `configmap.yaml` の `image_url` で指定する。
+- 東京03の番組は、番組表で「東京０３」と全角のため、後半の「好きにさせるかッ」で照合する。
+- 全番組をまとめた `https://radipod.kkato.app/feed.xml`（表示名「radipod」、radipodリポジトリの `assets/radipod-cover-v1.png`）も残している。
+- 番組名・カバーは `configmap.yaml` の各ルールの `title`・`image_url` で指定する。
 - 起動時と30分ごとに過去7放送日を確認し、放送済みの未録音回を取得する。
 - 録音はPVC `radipod-data` に保存。Pod再作成でも残る。
 - Cloudflare TunnelによるHTTPS配信。RSSと音声の両方にBasic認証が必要。
