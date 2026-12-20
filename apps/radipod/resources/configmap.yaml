@@ -14,5 +14,9 @@ data:
       "poll_interval": "30m",
       "lookback_days": 7,
       "record_timeout": "30m",
-      "rules": [{ "station": "TBS", "match": "日曜天国" }]
+      "rules": [
+        { "station": "TBS", "match": "日曜天国" },
+        { "station": "LFR", "match": "オードリーのオールナイトニッポン" },
+        { "station": "JOAK", "match": "好きにさせるかッ" }
+      ]
     }
