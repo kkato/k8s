@@ -6,9 +6,7 @@
 | --- | --- | --- |
 | 安住紳一郎の日曜天国 | TBS | `https://radipod.kkato.app/feeds/nichiten.xml` |
 | オードリーのオールナイトニッポン | LFR | `https://radipod.kkato.app/feeds/audrey.xml` |
-| 東京03の好きにさせるかッ！ | JOAK | `https://radipod.kkato.app/feeds/tokyo03.xml` |
 
-- 東京03の番組は、番組表で「東京０３」と全角のため、後半の「好きにさせるかッ」で照合する。
 - 全番組をまとめた `https://radipod.kkato.app/feed.xml`（表示名「radipod」、radipodリポジトリの `assets/radipod-cover-v1.png`）も残している。
 - 番組名・カバーは `configmap.yaml` の各ルールの `title`・`image_url` で指定する。
 - 起動時と30分ごとに過去7放送日を確認し、放送済みの未録音回を取得する。
