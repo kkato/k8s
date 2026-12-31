@@ -28,13 +28,6 @@ data:
           "feed": "audrey",
           "title": "オードリーのオールナイトニッポン",
           "image_url": "https://www.allnightnippon.com/wp/assets/uploads/2024/03/8f8f2ad1c0b627b1c5b12ec6e6be5536.jpg"
-        },
-        {
-          "station": "JOAK",
-          "match": "好きにさせるかッ",
-          "feed": "tokyo03",
-          "title": "東京03の好きにさせるかッ！",
-          "image_url": "https://img.nhk.jp/static/assets/images/radioseries/rs/Y5MG659NGN/Y5MG659NGN-org_4f3e4be580eca1270486152aadd0acc2.jpg"
         }
       ]
     }
